@@ -26,7 +26,25 @@ If you would like to use additional stiles, you can connect extensions.
 
 ### Installation
 
+### Installation
+
+**pnpm**
+```sh
+pnpm add qr-code-styling
 ```
+
+**bun**
+```sh
+bun add qr-code-styling
+```
+
+**yarn**
+```sh
+yarn add qr-code-styling
+```
+
+**npm**
+```sh
 npm install qr-code-styling
 ```
 
